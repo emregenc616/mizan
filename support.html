@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destek &amp; SSS — Mizan: Gelir Gider Takibi</title>
+  <style>
+    :root {
+      --bg: #F6F5F1;
+      --surface: #FFFFFF;
+      --border: #E7E5DE;
+      --text: #18181B;
+      --muted: #64656C;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D0E11;
+        --surface: #16181D;
+        --border: #262932;
+        --text: #F4F3EF;
+        --muted: #9A9DA8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 36px 20px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    header a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+    }
+    h1 {
+      margin: 8px 0 4px;
+      font-size: 28px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+    }
+    .card p, .card li {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ol {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <a href="./index.html">&larr; Ana Sayfa</a>
+      <h1>Destek &amp; Sıkça Sorulan Sorular</h1>
+      <div class="meta">Mizan: Gelir Gider Takibi iOS Uygulaması</div>
+    </header>
+
+    <section class="card">
+      <h2>Arkaya Çift Dokun (Back Tap) nasıl kurulur?</h2>
+      <ol>
+        <li>iPhone'da <strong>Ayarlar &gt; Erişilebilirlik &gt; Dokunma &gt; Arkaya Dokun</strong> menüsüne girin.</li>
+        <li><strong>Çift Dokunma</strong> seçeneğini açın ve en alttaki Kestirmeler bölümünden <strong>Hızlı Gider Ekle</strong>, <strong>Hızlı İşlem Ekle</strong> veya <strong>Hızlı Birikim Ekle</strong> kestirmesini seçin.</li>
+        <li>Telefonun arkasına çift dokunduğunuzda uygulama açılmadan mini kayıt penceresi açılır; bilgileri girip OK dediğinizde kaydedilir ve kapanır.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Uygulamayı silersem verilerim geri gelir mi?</h2>
+      <p>Evet. iCloud hesabınız açıksa kayıtlarınız kişisel CloudKit alanınızda ve iCloud Drive yedeğinizde saklanır. Uygulamayı yeniden yüklediğinizde kayıtlar otomatik senkronize olur veya ana ekrandaki <strong>Yedeği Geri Yükle</strong> kartından tek dokunuşla geri yükleyebilirsiniz. Ayrıca <strong>Ayarlar &gt; Yedekleme &amp; Bulut</strong> üzerinden Google Drive veya Dosyalar uygulamasına JSON yedeği alabilirsiniz.</p>
+    </section>
+
+    <section class="card">
+      <h2>6 haneli uygulama şifremi unutursam ne yapmalıyım?</h2>
+      <p>Şifre giriş ekranındaki <strong>Şifremi Unuttum</strong> butonuna dokunun. iPhone cihaz parolanız veya Face ID / Touch ID ile doğrulama yaptıktan sonra uygulama şifresi güvenli şekilde sıfırlanır.</p>
+    </section>
+
+    <section class="card">
+      <h2>Geri Bildirim ve Destek</h2>
+      <p>Hata bildirimi veya önerileriniz için <a href="https://github.com/emregenc616/mizan/issues">GitHub Destek Sayfası (Issues)</a> üzerinden bizimle iletişime geçebilirsiniz.</p>
+    </section>
+  </main>
+</body>
+</html>
